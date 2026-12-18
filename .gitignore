@@ -1,0 +1,6 @@
+# 不发布打包文件与系统临时文件
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
